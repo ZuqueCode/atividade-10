@@ -6,8 +6,6 @@ form.addEventListener('submit', function(e){
     e.preventDefault();
 
 
-    
-
     let nome = document.getElementById('nome').value;
     let email = document.getElementById('email').value;
     let telefone = document.getElementById('telefone').value;
@@ -43,7 +41,6 @@ form.addEventListener('submit', function(e){
      if(motivo.length < 10) return alert("Motivo pequeno!");
      if(!termo) return alert("aceite os termos para a adoção!");
          
-
 
 
      if (moradia == "apartamento" && quintal.value == "sim"){
